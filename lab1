@@ -1,0 +1,18 @@
+# Proyecto MVC Java - lab1
+
+## IDE y JDK
+- IDE recomendado: IntelliJ IDEA / Eclipse
+- JDK: 17 
+
+## Cómo ejecutar
+1. Abrir el proyecto en tu IDE.
+2. Compilar el proyecto.
+3. Ejecutar la clase `com.unachi.prog5.Main` para probar la aplicación.
+4. Para pruebas unitarias, ejecutar la clase `com.unachi.prog5.model.PersonaTest` con JUnit 5.
+
+## Observaciones
+- Proyecto con arquitectura MVC básica.
+- La vista se realiza por consola.
+- La clase `Student` incluye pruebas unitarias.
+- Se recomienda JDK 17 para compatibilidad total.
+- Fácil de extender para múltiples modelos o funcionalidades.
